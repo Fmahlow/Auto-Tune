@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\begin{document}
+
+\begin{center}
+{\Large \textbf{Response to the Editor}}\\
+\vspace{0.5em}
+Manuscript: \textit{Automated Fine-Tuning of Diffusion Models for Learning Underrepresented Concepts from Web-Scraped Data}
+\end{center}
+
+\vspace{1em}
+
+\noindent We thank the Editor for assessing the revised manuscript and for checking the relevance of its reference list. We have made the requested amendments, as detailed below.
+
+\section*{Editor}
+
+\begin{enumerate}[label=\textbf{C\arabic*.}, leftmargin=*]
+\item \textbf{Removal of reviewer-suggested citations:} We have assessed your revised manuscript and note that you have included citations to articles suggested by the reviewers in your revision. As part of our efforts to ensure the relevance of the citations in our articles, we have carefully reviewed the reviewers' suggestions, and kindly ask that you remove the following citations to papers suggested by the reviewers: [18] ``Image translation as diffusion visual programmers'' ICLR; [20] ``Diffusion-inspired truncated sampler for text-video retrieval'' NeurIPS; [23] ``Aprompt: Attention prompt tuning for efficient adaptation of pre-trained language models'' EMNLP.
+
+\textbf{\textcolor{blue}{Response:}} We have removed the three citations, together with the sentences that discussed them, from the Related Work section (Section~2):
+\begin{itemize}
+\item \textit{Image translation as diffusion visual programmers} (former [18]): the sentence describing the Diffusion Visual Programmer (DVP) was removed from the ``Diffusion Models'' paragraph.
+\item \textit{Diffusion-inspired truncated sampler for text-video retrieval} (former [20]): the sentence describing DITS was removed from the paragraph on video diffusion models.
+\item \textit{Aprompt: Attention prompt tuning for efficient adaptation of pre-trained language models} (former [23]): the sentence describing APROMPT was removed from the ``Fine-tuning'' paragraph.
+\end{itemize}
+The corresponding entries were also deleted from the bibliography, so none of these works is cited anywhere in the manuscript. The surrounding text needed no further changes.
+
+\item \textbf{Relevance of the reference list:} Please check your whole reference list carefully to ensure ALL citations are directly relevant to the specific topic of the manuscript.
+
+\textbf{\textcolor{blue}{Response:}} After removing the three works above, we checked the whole reference list again. The remaining references cover diffusion and generative models, few-shot fine-tuning and personalization of text-to-image models (DreamBooth, Textual Inversion, LoRA), bias and cultural representation in generative models, and the evaluation metrics used in the paper (CLIP Score, FID, KID). They relate directly to the topic of the manuscript and to the methods and evaluation it uses. During this check we also found that the Textual Inversion paper (Gal et al.) appeared twice in the reference list, once as the arXiv preprint and once as the ICLR 2023 publication. We merged the two entries into the single ICLR 2023 reference. Apart from these changes to the reference list, the manuscript is unchanged.
+\end{enumerate}
+
+\end{document}
